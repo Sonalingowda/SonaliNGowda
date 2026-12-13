@@ -44,7 +44,7 @@ Lately, two questions keep showing up in my projects. Can I retrace how a model 
 
 ## ⌁ ACTIVITY GARDEN
 
-[Explore my contributions on GitHub ↗](https://github.com/Sonalingowda?tab=overview)
+[![My GitHub contribution calendar](assets/garden.svg)](https://github.com/Sonalingowda?tab=overview)
 
 ## ⌁ CONNECT
 
