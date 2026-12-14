@@ -1,6 +1,6 @@
 ![A moonlit Bengaluru skyline beyond a violet-lit coding desk](assets/moonlight.png)
 
-<p align="center"><img src="assets/namaskara.svg" width="640" alt="Namaskara, I'm Sonali 👋"><br>
+<p align="center"><img src="https://raw.githubusercontent.com/Sonalingowda/SonaliNGowda/3d373b12a6ecf82717d7951d860133a2fbf292f0/assets/namaskara.svg" width="640" alt="Namaskara, I'm Sonali 👋"><br>
 <b>AI/ML × Web3 × Emerging Technologies</b><br>
 <sub>Bengaluru, India · B.E. in AI &amp; ML · BMS Institute of Technology and Management · 2028</sub></p>
 
