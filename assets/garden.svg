@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 202">
 <rect width="864" height="202" rx="16" fill="#100e20"/>
 <g fill="#c7b9ed" font-family="monospace" font-size="13">
-<text x="28" y="30" font-size="17">296 contributions in the last year</text>
+<text x="28" y="30" font-size="17">273 contributions in the last year</text>
 <text x="664" y="30">Less</text><text x="800" y="30">More</text>
 <rect x="709" y="19" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="725" y="19" width="12" height="12" rx="3" fill="#49327d"/>
@@ -385,4 +385,6 @@
 <rect x="793" y="150" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="793" y="165" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="808" y="75" width="12" height="12" rx="3" fill="#25213d"/>
+<rect x="808" y="90" width="12" height="12" rx="3" fill="#25213d"/>
+<rect x="808" y="105" width="12" height="12" rx="3" fill="#25213d"/>
 </g></svg>
