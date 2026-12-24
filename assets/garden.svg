@@ -30,7 +30,7 @@
 <rect x="58" y="135" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="58" y="150" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="58" y="165" width="12" height="12" rx="3" fill="#49327d"/>
-<rect x="73" y="75" width="12" height="12" rx="3" fill="#b48aff"/>
+<rect x="73" y="75" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="73" y="90" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="73" y="105" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="73" y="120" width="12" height="12" rx="3" fill="#25213d"/>
@@ -77,7 +77,7 @@
 <rect x="163" y="90" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="163" y="105" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="163" y="120" width="12" height="12" rx="3" fill="#49327d"/>
-<rect x="163" y="135" width="12" height="12" rx="3" fill="#b48aff"/>
+<rect x="163" y="135" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="163" y="150" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="163" y="165" width="12" height="12" rx="3" fill="#49327d"/>
 <text x="178" y="62">Mar</text>
@@ -101,7 +101,7 @@
 <rect x="208" y="120" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="208" y="135" width="12" height="12" rx="3" fill="#49327d"/>
 <rect x="208" y="150" width="12" height="12" rx="3" fill="#8054cc"/>
-<rect x="208" y="165" width="12" height="12" rx="3" fill="#b48aff"/>
+<rect x="208" y="165" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="223" y="75" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="223" y="90" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="223" y="105" width="12" height="12" rx="3" fill="#25213d"/>
@@ -109,7 +109,7 @@
 <rect x="223" y="135" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="223" y="150" width="12" height="12" rx="3" fill="#b48aff"/>
 <rect x="223" y="165" width="12" height="12" rx="3" fill="#8054cc"/>
-<rect x="238" y="75" width="12" height="12" rx="3" fill="#b48aff"/>
+<rect x="238" y="75" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="238" y="90" width="12" height="12" rx="3" fill="#e6d5ff"/>
 <rect x="238" y="105" width="12" height="12" rx="3" fill="#b48aff"/>
 <text x="238" y="62">Apr</text>
@@ -388,4 +388,5 @@
 <rect x="808" y="90" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="808" y="105" width="12" height="12" rx="3" fill="#25213d"/>
 <rect x="808" y="120" width="12" height="12" rx="3" fill="#25213d"/>
+<rect x="808" y="135" width="12" height="12" rx="3" fill="#25213d"/>
 </g></svg>
